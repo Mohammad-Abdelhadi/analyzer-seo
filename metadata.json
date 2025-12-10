@@ -1,0 +1,5 @@
+{
+  "name": "SEO Template Analyzer",
+  "description": "A tool to analyze SEO content templates against specific focus keywords, density, and formatting rules.",
+  "requestFramePermissions": []
+}
